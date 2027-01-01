@@ -7,7 +7,7 @@ landing:
   location: "Brummen"
   github: "https://github.com/imreBoersma"
   linkedin: "https://www.linkedin.com/in/imreb/"
-  headshot: "/headshot.jpg"
+  headshot: "/headshot.webp"
   cta:
     label: "Bekijk mijn werk"
     href: "#projects"
