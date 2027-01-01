@@ -16,6 +16,8 @@ export type LandingCopy = {
 };
 
 export type Landing = {
+	/** Shown on the generated CV only. */
+	email: string;
 	location: string;
 	github: string;
 	linkedin: string;

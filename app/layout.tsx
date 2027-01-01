@@ -20,9 +20,9 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
-	title: "Imre Boersma | Softwareontwikkelaar",
+	title: "Imre Boersma | Full-stack developer",
 	description:
-		"Imre Boersma is softwareontwikkelaar bij Watch-E in Arnhem en werkt daar aan de MijnEnergieBundel-app voor iOS en Android. In de vrije tijd bouwt Imre websites en apps voor verenigingen in Brummen.",
+		"Imre Boersma is full-stack developer bij Watch-E in Arnhem en werkt daar aan een IoT-platform dat meetdata uit woningen verwerkt. In de vrije tijd bouwt Imre websites en apps voor verenigingen in Brummen.",
 	icons: {
 		icon: [
 			{ url: "/favicon/favicon.ico", sizes: "any" },

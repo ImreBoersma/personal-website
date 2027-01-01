@@ -5,6 +5,7 @@ resume:
   href: "/CV Imre Boersma.pdf"
 landing:
   location: "Brummen"
+  email: "imre.boersma@gmail.com"
   github: "https://github.com/imreBoersma"
   linkedin: "https://www.linkedin.com/in/imreb/"
   headshot: "/headshot.webp"
@@ -13,9 +14,9 @@ landing:
     href: "#projects"
   landingCopy:
     greet: "Hoi, ik ben"
-    role: "Softwareontwikkelaar"
-    sub: "Ik maak apps en webapplicaties met React, C# en .NET."
-    avail: "Softwareontwikkelaar bij Watch-E"
+    role: "Full-stack developer"
+    sub: "Ik bouw webapplicaties in C#/.NET en React en zorg dat ze blijven draaien."
+    avail: "Full-stack developer bij Watch-E"
     badge: "Fullstack"
 about:
   eyebrow: "Over mij"
@@ -37,8 +38,10 @@ sections:
     description: "Heb je een vraag, een idee of een project? Stuur me gerust een berichtje."
 ---
 
-Thuis draait een server met Home Assistant en een aantal andere tools die ik zelf beheer. Voor de bedrijven van familie maak ik formulieren en administratieve apps.
+Beheer hoort voor mij bij het bouwen. Voor Harmonieorkest Brummen zette ik 16 mailboxen over naar Google Workspace. Thuis draai ik Home Assistant met eigen monitoring op een Raspberry Pi. Voor de bedrijven van familie maak ik formulieren en administratieve apps.
 
-Ik spreek Nederlands als moedertaal en Engels vloeiend.
+Ik spreek Nederlands als moedertaal en Engels op professioneel werkniveau.
+
+Bij CJW Brummen was ik van 2017 tot en met 2025 kampleiding en bij Scouting was ik van 2018 tot 2022 penningmeester van explorertak Tapawingo.
 
 Naast het programmeren speel ik hoorn en trompet, componeer ik, wandel ik graag en speel ik Dungeons & Dragons en bordspellen.
