@@ -9,7 +9,7 @@ const securityHeaders = [
 	{ key: "Cross-Origin-Opener-Policy", value: "same-origin" },
 	{
 		key: "Permissions-Policy",
-		value: "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+		value: "camera=(), microphone=(), geolocation=()",
 	},
 	{
 		key: "Strict-Transport-Security",
