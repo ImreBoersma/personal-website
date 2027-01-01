@@ -31,6 +31,7 @@ const nextConfig: NextConfig = {
 		// Inline the (small) CSS into the HTML so it isn't a render-blocking request,
 		// which gates FCP and therefore LCP.
 		inlineCss: true,
+		agentUpgrade: "security",
 	},
 	async headers() {
 		return [
