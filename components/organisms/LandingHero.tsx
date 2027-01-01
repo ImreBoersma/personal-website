@@ -6,8 +6,8 @@ const lato = "var(--font-lato), 'Lato', system-ui, sans-serif";
 
 const navLinks = [
 	{ href: "#about", label: "Over mij" },
-	{ href: "#projects", label: "Werk" },
 	{ href: "#experience", label: "Ervaring" },
+	{ href: "#projects", label: "Werk" },
 	{ href: "#skills", label: "Vaardigheden" },
 	{ href: "#contact", label: "Contact" },
 ];

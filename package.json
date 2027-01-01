@@ -6,7 +6,8 @@
 		"dev": "next dev --webpack",
 		"build": "next build",
 		"start": "next start",
-		"lint": "biome check --write ."
+		"lint": "biome check --write .",
+		"cv": "'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless --no-pdf-header-footer --virtual-time-budget=5000 --print-to-pdf='public/CV Imre Boersma.pdf' http://localhost:3000/cv"
 	},
 	"dependencies": {
 		"@fortawesome/fontawesome-svg-core": "^7.3.1",

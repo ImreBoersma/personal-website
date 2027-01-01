@@ -45,29 +45,6 @@ export default async function Home() {
 						/>
 					</section>
 
-					<section id="projects">
-						<PortfolioSection
-							eyebrow={profile.sections.projects.eyebrow}
-							title={profile.sections.projects.title}
-							description={profile.sections.projects.description}
-							accent="brand"
-						>
-							<div className="mt-8 grid gap-6 md:grid-cols-2">
-								{projects.map((project) => (
-									<ProjectCard
-										key={project.title}
-										title={project.title}
-										description={project.description}
-										role={project.role}
-										stack={project.stack}
-										link={project.link}
-										repo={project.repo}
-									/>
-								))}
-							</div>
-						</PortfolioSection>
-					</section>
-
 					<section
 						id="experience"
 						className="rounded-[2rem] border border-line bg-white p-8 shadow-[0_16px_40px_-28px_rgba(26,26,26,0.3)] sm:p-10"
@@ -137,6 +114,29 @@ export default async function Home() {
 								</div>
 							</div>
 						</div>
+					</section>
+
+					<section id="projects">
+						<PortfolioSection
+							eyebrow={profile.sections.projects.eyebrow}
+							title={profile.sections.projects.title}
+							description={profile.sections.projects.description}
+							accent="brand"
+						>
+							<div className="mt-8 grid gap-6 md:grid-cols-2">
+								{projects.map((project) => (
+									<ProjectCard
+										key={project.title}
+										title={project.title}
+										description={project.description}
+										role={project.role}
+										stack={project.stack}
+										link={project.link}
+										repo={project.repo}
+									/>
+								))}
+							</div>
+						</PortfolioSection>
 					</section>
 
 					<section

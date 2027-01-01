@@ -1,7 +1,10 @@
 ---
 role: Softwareontwikkelaar
 company: Feestfabriek
-period: "okt 2024 - okt 2025"
+period: "okt 2024 - sep 2025"
 location: Doetinchem
 ---
-Ik heb met React en C# het aanmeldportal voor vrijwilligers van de Zwarte Cross gebouwd, dat door ongeveer 10.000 mensen gebruikt wordt. De persoonsgegevens heb ik beveiligd met encryptie, authenticatie en autorisatie. Ook was ik medeverantwoordelijk voor het interne planningsysteem van de Zwarte Cross.
+Ik werkte aan het portaal waarmee vrijwilligers zich aanmelden voor diensten op de Zwarte Cross. Het wordt door ruim 5.500 vrijwilligers gebruikt en is nog steeds live.
+
+- Frontend in React en Tailwind CSS
+- API in C#/.NET op een bestaande MSSQL-database
